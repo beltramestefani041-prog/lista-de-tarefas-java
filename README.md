@@ -1,4 +1,4 @@
-# Velary Tech - Task Manager
+# Velary Tech - Gerenciador de Tarefas
 
 Um gerenciador de tarefas Desktop desenvolvido em Java com interface gráfica em Swing. O aplicativo realiza o CRUD completo de tarefas de forma intuitiva e visual.
 
@@ -19,7 +19,7 @@ Um gerenciador de tarefas Desktop desenvolvido em Java com interface gráfica em
 * **Linguagem:** Java (JDK)
 * **Interface Gráfica:** Java Swing
 * **IDE:** Visual Studio Code (VS Code)
-* **Versionamento:** Git & GitHub
+* **Controle de versão:** Git e GitHub
 
 ---
 
